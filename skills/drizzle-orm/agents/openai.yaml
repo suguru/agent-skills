@@ -1,0 +1,4 @@
+interface:
+  display_name: "Drizzle ORM"
+  short_description: "Build and debug Drizzle ORM projects"
+  default_prompt: "Use $drizzle-orm to add a type-safe schema change and migration to this Drizzle project."
